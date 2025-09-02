@@ -1,0 +1,38 @@
+{
+  "name": "concafe",
+  "version": "1.0.0",
+  "description": "CONCAFE | BOOK & CAFE - A minimalist Japanese-inspired book cafe website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "concurrently \"npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch\" \"live-server --port=3000 --open=/index.html\"",
+    "build": "npx tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "serve": "live-server --port=3000 --open=/index.html",
+    "start": "live-server --port=3000",
+    "preview": "live-server --port=3000",
+    "vercel-build": "npm run build"
+  },
+  "keywords": [
+    "book-cafe",
+    "tailwindcss",
+    "japanese-minimalism",
+    "static-website",
+    "vercel"
+  ],
+  "author": "CONCAFE",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/concafe.git"
+  },
+  "homepage": "https://concafe.vercel.app",
+  "dependencies": {
+    "tailwindcss": "^3.4.17"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "live-server": "^1.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
